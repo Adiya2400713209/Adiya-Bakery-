@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html> lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Adiya Bakery</title>
+<style>
+	body{
+		font;family: 'Segoe UI',sans-serif;
+        margin: 0;
+        padding: 0;
+        background:-color: #fffaf2;
+        color: #333;
+}
+
+    header {
+	    background-color: #e67e22;
+	    color:white;
+	    text-align: center;
+	    padding: 20px 0;
+}
+
+    header h1 {
+	    margin: 0;
+	    font-size: 2.5em;
+	    letter-spacing: 1px;
+
+}
+
+    nav ul{
+	    list-style: none;
+	    margin:10px 0 0;
+	    padding: 0;
+}
+
+    nav ul li {
+	    display: inline-block;
+	    margin: 0 15px;
+}
+
+    nav ul li a {
+	    color: white;
+	    text-decoration: none;
+	    font-weight: bold;
+}
+
+    nav ul li a:hover {
+	    text-decoration: underline;
+}
+
+    .hero {
+	    background: url('https://image.unsplash.com/photo-160 1050690597-5a8f5cb84c36') no-repeat center/cover;
+	    text-align: center;
+	    color: white;
+	    padding: 120px 20px;
+}
+
+    .hero h2 {
+	    font-size: 2.5em;
+	    margin: 0;
+}
+
+    .hero p {
+	    font-size: 1.2em;
+	    margin-top: 10px;
+}
+
+    .btn {
+	    display: inline-block;
+	    margin-top: 20px;
+	    padding: 12px 25px;
+	    background-color: #d35400;
+	    color: white;
+	    text-decoration: none;
+	    border-radius: 6px;
+}
+
+    .btn hover {
+	    background-color: #b24d00;
+}
+
+    section {
+	    padding: 50px 20px;
+	    text-align: center;
+}
+
+    .products {
+	background-color: #fff;
+} 
+
+    .product-grid {
+	    display: flex;
+	    flex-wrap: wrap;
+	    justify-content: center;
+	    gap: 20px;
+}
+
+    .product {
+	    background: #fff;
+	    border-radius: 10px;
+	    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+	    width: 280px;
+	    padding: 15px;
+}
+
+    .product img {
+	    width: 100%;
+	    border-radius: 10px;
+}
+
+    .product h3 {
+	    color: #d35400;
+}
+
+    .about, .contact {
+	    background-color: #fef5e7;
+}
+
+    form {
+	    max-width: 400px;
+	    margin: 0 auto;
+	    text-align: left;
+}
+
+    label {
+	    display: block;
+	    margin-top: 10px;
+}
+
+    input, textarea {
+	    width: 100%;
+	    padding: 10px;
+	    margin-top: 5px;
+	    border: 1px solid #ccc;
+	    border-radius: 5px;
+}
+
+    bottom: {
+	    margin-top: 15px;
+	    padding: 10px 20px;
+	    background-color: #d35400;
+	    color: white;
+	    border: none;
+	    border-radius: 5px;
+	    cursor: pointer;
+}
+
+    bottom: hover {
+	    background-color: #b24d00;
+}
+
+    footer {
+	    background-color: #e67e22;
+	    color: white;
+	    text-align: center;
+	    padding: 15px;
+	    margin-top: 30px;
+}
+    </style>
+</head>
+<body>
+	<header>
+		<h1>Adiya Bakery</h1>
+		<nav>
+			<ul>
+				<li><a href="#home">Home</a></li>
+				<li><a href="#about">About Us</a></li>
+				<li><a href="#contact">Contact</a></li>
+			</ul>
+		</nav>
+	</header>
+
+	<section id="home" class="hero">
+		<h2>Welcome to Adiya Bakery</h2>
+		<p>Fresh baked breads, cakes and pastries every single day.</p>
+		<a href="#about" class="btn">Learn More</a>
+	</section>
+
+	<section class="products">
+		<h2>Our Best Sellers</h2>
+		<div class="products-grid">
+			<div class="product">
+				<img src="https://images.unsplash.com/photo-1542826438-0296f8b7e79f" alt="cupcake">
+				<h3>Vanilla Cupcakes</h3>
+				<p>soft, creamy, and irresistible.</p>
+			</div>
+			<div class="product">
+				<img scr="https://images.unsplash.com/photo-1512058564366-18510be2db19" alt="Bread">
+			<h3>Classic Bread Loaf</h3>
+			<p>Baked daily using natural ingredients.</p>
+		</div>
+		<div class="product">
+			<img src="https://images.unsplash.com/photo-1517685352821-92cf88aee5a5" alt="Croissant">
+			<h3>Butter Croissants</h3>
+			<p>Flaky and golden with a buttery taste.</p>
+		</div>
+	  </div>
+	 </section>
+
+	 <section id="about" class="about">
+	 	<h2>About Adiya Bakery</h2>
+	 	<p>Adiya Bakery was founded with a passion for baking and a commitment to quality. Every loaf,cake,and pastrywe make it prepared with care using only the finest ingredients.</p>
+	 	<p>Our goal is to bring people together with the comforting taste of fresh, homemade baked goods.</p>
+	 </section>
+
+	 <section id="contact" class="contact">
+	 	<h2>Contact Us</h2>
+	 	<p>We'd love to hear fro you! Drop us a message below.</p>
+	 	<form>
+	 		<label for="name">Name:</label>
+	 		<input type="text" id="name" placeholder="Your Name">
+
+	 		<label for="email">Email:</label>
+	 		<input type="email" id="email" placeholder="Your email">
+
+	 		<label for="message">Message:</label>
+	 		<textarea id="message" rows="4"> placeholder="Your message"></textarea>
+
+	 		<button type="submit">send</button>
+	 	</form>
+	 </section>
+
+	 <footer>
+	 	<p>&copy; 2025 Adiya Bakery | All Rights Reserved</p>
+	 </footer>
+	</body>
+	</html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+	;
+}
